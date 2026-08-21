@@ -1,8 +1,9 @@
 # VYRA Commerce - Retail Analytics Dashboard
 
-🔗 View Interactive Dashboard:
+🔗 View Interactive Dashboard
+
 https://app.powerbi.com/groups/me/reports/04cd8f2e-3214-49a7-b23e-7801444ac23b/7ae2d763ace8141f7275?experience=power-bi
-ضع رابط Power BI هنا
+
 ## Project Overview
 
 VYRA Commerce Retail Analytics Dashboard is a data-driven Power BI project designed to analyze retail sales performance, inventory status, and product behavior.
