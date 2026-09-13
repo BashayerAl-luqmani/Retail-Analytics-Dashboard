@@ -6,7 +6,7 @@ VYRA Commerce Retail Analytics Dashboard is a data-driven Power BI project desig
 
 The dashboard provides business insights into sales trends, product performance, stock levels, and inventory risks to support better decision-making.
 
----
+![Retail Analytics Dashboard](03_Images/Retail_Dashboard_screenshot.png)
 
 ## Business Problem
 
