@@ -62,4 +62,4 @@ This project analyzes retail data to identify these issues and provide actionabl
 **5. Product Sales vs Inventory Analysis**
 - Scatter Chart
 - Analyzes the relationship between product sales performance and stock levels.
-- Helps identify products requiring inventory optimization.
+- Helps identify products requiring inventory optimization
